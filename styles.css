@@ -8,7 +8,7 @@
   --accent: #ff9fc9; 
   --dark: #2c2c2c;
   --muted: #666;
-  --bg: #fff7fb; /* fondo rosa */
+  --bg: #eac9d9; /* fondo rosa */
   --container-width: 1100px;
 }
 
@@ -41,6 +41,32 @@ header.site-header{
   gap: 20px;
 }
 
+/* Foto del perfil - Ejercicio 2 y Ejercicio 9 */
+.profile-photo{
+  width: 200px; /* ajustable */
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+  border: 3px solid var(--main-pink);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.profile-link:focus .profile-photo,
+.profile-photo:hover{
+  transform: translateY(-4px) scale(1.02);
+  box-shadow: 0 16px 30px rgba(0,0,0,0.12);
+}
+
+.site-title{
+  font-family: 'Playfair Display', serif; /* letra elegante */
+  font-size: 2rem;
+  margin: 0;
+  color: var(--dark);
+}
+.role{
+  margin: 6px 0 0 0;
+  color: var(--muted);
+  font-weight: 500;
+}
 
 /* Ejercicio 7: nav con Flexbox*/
 .nav-links{
@@ -64,7 +90,7 @@ header.site-header{
 
 /* Secciones - Ejercicio 5 box model */
 .section{
-  background: white;
+  background: rgb(246, 227, 239);
   padding: 20px;
   margin: 20px 0;
   border: 1px solid rgba(0,0,0,0.06);
@@ -147,3 +173,5 @@ p{
   .project-list{ flex-direction: column; }
 }
 
+/* Ejercicio 9: Toques finales - transiciones suaves */
+a{ transition: color 0.3s ease, background-color 0.3s ease; }
