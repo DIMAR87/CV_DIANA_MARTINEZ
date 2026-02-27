@@ -12,6 +12,36 @@
   --container-width: 1100px;
 }
 
+/* Ejercicio 6: Tipografía base */
+body{
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  background-color: var(--bg);
+  color: var(--dark);
+  line-height: 1.6;
+  margin: 0;
+  padding: 20px;
+}
+
+.container{
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Header */
+header.site-header{
+  background: linear-gradient(180deg, rgba(255,192,203,0.12), rgba(255,255,255,0.6));
+  color: var(--dark);
+  padding: 30px 0;
+  border-radius: 12px;
+}
+.header-inner{
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+
 /* Secciones - Ejercicio 5 box model */
 .section{
   background: white;
