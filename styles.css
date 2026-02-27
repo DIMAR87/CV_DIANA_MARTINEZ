@@ -42,6 +42,26 @@ header.site-header{
 }
 
 
+/* Ejercicio 7: nav con Flexbox*/
+.nav-links{
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  margin-top: 18px;
+}
+.nav-links a{
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-weight: 600;
+  color: var(--dark);
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+.nav-links a:hover{
+  background-color: var(--main-pink);
+  color: white;
+}
+
 /* Secciones - Ejercicio 5 box model */
 .section{
   background: white;
@@ -61,4 +81,58 @@ h2{
 p{
   color: var(--muted);
   font-size: 1rem;
+}
+
+/* Lista de proyectos - Ejercicio 7 flexbox */
+.project-list{
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+.project-list li{
+  flex: 1 1 300px;
+  min-width: 260px;
+}
+.project-list article{
+  padding: 14px;
+  border-radius: 10px;
+  background: linear-gradient(180deg, rgba(255,255,255,1), rgba(255,240,245,0.6));
+  height: 100%;
+}
+.project-list a{
+  display: inline-block;
+  margin-top: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  color: var(--main-pink);
+  transition: color 0.25s ease;
+}
+.project-list a:hover{ color: var(--accent); }
+
+/* Redes Sociales en Botones */
+.socials{
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.social{
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: white;
+  border: 1px solid rgba(0,0,0,0.06);
+  text-decoration: none;
+  font-weight: 600;
+}
+.social:hover{
+  background: var(--main-pink);
+  color: white;
+}
+
+/* Footer */
+.site-footer{
+  text-align: center;
+  background: linear-gradient(180deg, rgba(255,240,245,0.6), rgba(255,255,255,0.6));
 }
